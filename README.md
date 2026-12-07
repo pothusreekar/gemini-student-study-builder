@@ -15,7 +15,8 @@ An automated academic support workflow built with **Make** and **Google Gemini 2
 3. **Sheet Update (`Google Sheets - Update a Row`):** Dynamically maps the row number (`__ROW_NUMBER__`) and writes the generated AI study guide back into the `ai content` column.
 
 ## Workflow Architecture
-![Make Workflow Screenshot](<YOUR_SCREENSHOT_NAME.png>)
+
+<img width="1521" height="522" alt="Screenshot 2026-12-07 211031" src="https://github.com/user-attachments/assets/d8217445-db99-418b-a6f4-fe166773236e" />
 
 ## How to Use This Blueprint
 1. Download the `.json` blueprint file from this repository.
